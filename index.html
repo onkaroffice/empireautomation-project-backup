@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empire Automation | Industrial Electrical Automation & Control Panels</title>
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Empire Automation offers PLC, VFD, HMI, Relay Logic, MCC, PCC, and SCADA panels. We provide innovative automation solutions for manufacturing, power, water treatment, and more.">
+    <meta name="keywords" content="Empire Automation, Industrial Automation, PLC Panels, VFD Panels, MCC Panels, PCC Panels, SCADA, Control Panels, Electrical Automation, Pune Automation">
+    <meta name="author" content="Empire Automation">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Empire Automation | Industrial Electrical Automation & Control Panels">
+    <meta property="og:description" content="Innovative automation solutions: PLC, VFD, HMI, MCC, PCC panels & SCADA systems. Serving manufacturing, energy, water treatment & more.">
+    <meta property="og:image" content="logo/images.jpeg">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="logo/images.jpeg" type="image/png">
+
+    <!-- Structured Data: Local Business -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Empire Automation",
+      "image": "https://yourwebsite.com/logo/images.jpeg",
+      "url": "https://yourwebsite.com",
+      "telephone": "+91 9552915265",
+      "email": "empireautomation0230@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "B-03, Mangalmurti Industrial Complex, Hockey Stadium Road, T-Block, MIDC, Bhosari",
+        "addressLocality": "Pune",
+        "postalCode": "411026",
+        "addressCountry": "IN"
+      },
+      "description": "Empire Automation provides advanced PLC, VFD, HMI, MCC, PCC, and SCADA panels with retrofitting solutions for industrial automation."
+    }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; }
+        header { background: #002855; color: white; padding: 20px 10%; text-align: center; }
+        nav { display: flex; justify-content: center; gap: 20px; background: #00509e; padding: 10px 0; flex-wrap: wrap; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #ffd500; }
+        .hero { position: relative; overflow: hidden; height: 70vh; }
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .slider img {
+            width: 80%;
+            height: 50vh;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+            
+        }
+        .arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 10;
+        }
+        .arrow.left { left: 10px; }
+        .arrow.right { right: 10px; }
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            text-align: center;
+            background: rgba(0, 40, 85, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        section { padding: 40px 10%; }
+        h2 { color: #00509e; margin-bottom: 20px; text-align: center; }
+        .services, .industries, .clients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .clients-grid img {
+            width: 100%;
+            max-height: 100px;
+            object-fit: contain;
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .timeline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .timeline-step {
+            flex: 1 1 200px;
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .timeline-step h3 {
+            margin-bottom: 10px;
+            color: #00509e;
+        }
+        footer { background: #002855; color: white; text-align: center; padding: 20px 10px; margin-top: 20px; }
+        form { display: flex; flex-direction: column; gap: 10px; max-width: 500px; margin: auto; }
+        form input, form textarea, form button { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        form button { background: #00509e; color: white; border: none; cursor: pointer; }
+        form button:hover { background: #ffd500; color: #00509e; }
+        @media (max-width: 768px) {
+            .slider img { height: 50vh; }
+            .hero-text h1 { font-size: 1.5rem; }
+            .hero-text p { font-size: 1rem; }
+        }
+        /* contact number and whatspp */
+        header {
+    background: #002855;
+    color: white;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header-container {
+    text-align: center;
+    position: relative;
+}
+
+.header-title {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.header-subtitle {
+    font-size: 1rem;
+    margin: 5px 0 15px;
+}
+
+.header-contacts {
+    position: absolute;
+    top: 10px;
+    right: 5%;
+    display: flex;
+    gap: 10px;
+}
+
+/* Call Now button */
+.contact-button {
+    position: relative;
+    color: white;
+    background: #00509e;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+/* Call Now button vibration + pulsing ring */
+.call-button {
+    animation: ring 1s infinite;
+}
+
+/* Call Now button professional effect */
+.call-button {
+    background: #ff6b6b; /* professional red for calls */
+    animation: bounce 1.5s infinite, pulse-glow 2s infinite;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-3px); }
+    60% { transform: translateY(-2px); }
+}
+
+@keyframes pulse-glow {
+    0% { box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 107, 107, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 107, 107, 0); }
+}
+
+
+
+.contact-button:hover {
+    background: #ffd500;
+    color: #00509e;
+}
+
+/* Pulsing ring for Call Now */
+.call-button .pulse-ring {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120%;
+    height: 120%;
+    border: 2px solid #ffd500;
+    border-radius: 50px;
+    transform: translate(-50%, -50%);
+    animation: pulse 1.5s infinite;
+    z-index: -1;
+}
+@keyframes pulse {
+    0% { transform: translate(-50%, -50%) scale(0.9); opacity: 1; }
+    100% { transform: translate(-50%, -50%) scale(1.5); opacity: 0; }
+}
+
+/* WhatsApp button */
+.whatsapp-button {
+    background: #25D366;
+    animation: vibrate 0.5s infinite;
+}
+
+/* Mobile view adjustments */
+@media (max-width: 768px) {
+    .header-contacts {
+        position: static;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+/* header title */
+
+.header-title {
+    margin: 0;
+    font-size: 2rem;
+    opacity: 0;
+    animation: fadeIn 1.2s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/*
+/* nav bar home about service */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #00509e;
+    padding: 10px 5%;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    nav {
+        gap: 5px;
+        padding: 8px 2%;
+        flex-wrap: nowrap;       /* single line */
+        overflow-x: auto;        /* allow horizontal scroll */
+    }
+    nav a {
+        padding: 6px 8px;
+        font-size: 0.85rem;
+        flex: none;              /* remove stretching */
+    }
+}
+
+
+
+
+
+/* aboout stlyle */
+.about-section {
+    background: #f9f9f9;
+    padding: 40px 10%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+.about-section h2 {
+    color: #00509e;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.about-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.about-content li {
+    background: url('https://cdn-icons-png.flaticon.com/512/32/32195.png') no-repeat left center;
+    background-size: 20px;
+    padding-left: 30px;
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .about-section {
+        padding: 20px;
+    }
+    .about-section h2 {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* servicesss */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #00509e;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
+/* how we work */
+.vertical-timeline {
+    position: relative;
+    margin: 40px auto;
+    padding: 10px 0;
+    max-width: 800px;
+}
+
+.vertical-timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: #00509e;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+    padding-left: 60px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards;
+}
+
+.timeline-item:nth-child(odd) { animation-delay: 0.3s; }
+.timeline-item:nth-child(even) { animation-delay: 0.6s; }
+
+.timeline-icon {
+    position: absolute;
+    left: 0;
+    background: #ffd500;
+    color: #002855;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.timeline-content h3 {
+    margin-bottom: 10px;
+    color: #00509e;
+}
+
+.timeline-content ul {
+    margin: 0;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .vertical-timeline::before {
+        left: 10px;
+    }
+    .timeline-item {
+        padding-left: 50px;
+    }
+    .timeline-icon {
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+    }
+}
+
+
+/* indersiri we serve */
+.industries {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+.industry-card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    color: #00509e;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.industry-card:nth-child(2n) { animation-delay: 0.2s; }
+.industry-card:nth-child(3n) { animation-delay: 0.4s; }
+
+.industry-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    background: #00509e;
+    color: white;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .industry-card {
+        font-size: 0.9rem;
+        padding: 15px;
+    }
+}
+
+
+
+/* our client */
+#clients {
+  background: #f9f9f9;
+  padding: 50px 10%;
+  text-align: center;
+}
+
+#clients h2 {
+  color: #00509e;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.clients-intro {
+  color: #555;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.clients-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.client-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 160px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.client-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.client-card:hover img {
+  filter: grayscale(0%);
+}
+
+@media (max-width: 768px) {
+  .client-card {
+    width: 120px;
+    height: 80px;
+  }
+}
+
+
+/* footer... */
+footer {
+    background: #002855;
+    color: white;
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-about {
+    flex: 1 1 300px;
+    text-align: left;
+}
+
+.footer-about h3 {
+    margin-bottom: 10px;
+    color: #ffd500;
+}
+
+.footer-social {
+    flex: 1 1 200px;
+    text-align: left;
+}
+
+.footer-social h4 {
+    margin-bottom: 10px;
+    color: #ffd500;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+    color: #ffd500;
+}
+
+.footer-bottom {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .footer-about, .footer-social {
+        text-align: center;
+    }
+}
+
+
+
+
+.footer-links h4 {
+    margin-bottom: 10px;
+    color: #ffd500;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffd500;
+}
+
+
+
+/* try and erro */
+@media (max-width: 768px) {
+    .logo-title img {
+        width: 15px; /* smaller logo */
+    }
+
+    .header-title {
+        font-size: 1rem !important; /* smaller text */
+    }
+
+    .header-subtitle {
+        font-size: 0.4rem !important; /* smaller subtitle */
+    }
+
+    .header-contacts a {
+        font-size: 0.6rem !important; /* smaller buttons */
+        padding: 3px 6px !important;
+    }
+}
+
+/* overlaping name and  contact */ 
+
+
+/* 
+@media (max-width: 1024px) {
+  .header-title {
+    font-size: 1.8rem !important;
+  }
+
+  .header-subtitle {
+    font-size: 0.9rem !important;
+  }
+
+  .header-contacts a {
+    padding: 6px 12px !important;
+    font-size: 0.9rem !important;
+  }
+
+  .logo-title img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+} */
+
+
+
+
+        </style>
+
+    <!-- Existing CSS and libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Your existing header, nav, sections, services, etc. remain unchanged -->
+    <!-- Paste your current body content here -->
+
+
+
+    <header>
+        <div class="header-container" style="
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            text-align: center;
+        ">
+          <div class="logo-title" style="
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 10px;
+              flex-wrap: nowrap;
+              margin-bottom: 5px;
+          ">
+            <img src="logo/logook.jpg" alt="Logo" style="
+                width: clamp(50px, 8vw, 80px);
+                height: clamp(50px, 8vw, 80px);
+                border-radius: 50%;
+                object-fit: cover;
+            ">
+            <h1 class="header-title" style="
+                font-size: clamp(1.5rem, 4vw, 2.5rem);
+                font-weight: 900;
+                background: linear-gradient(90deg, #ff7e5f, #feb47b);
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+                margin: 0;
+            ">
+              Empire Automation
+            </h1>
+          </div>
+      
+          <p class="header-subtitle" style="
+              font-size: clamp(0.8rem, 2vw, 1rem);
+              color: #f0f0f0;
+              margin-bottom: 10px;
+          ">
+            Your Process, Our Control — Perfectly Automated
+          </p>
+      
+          <!-- Buttons row -->
+          <div class="header-contacts" style="
+              display: flex;
+              gap: 10px;
+              flex-wrap: wrap;
+              justify-content: center;
+              margin-top: 5px;
+          ">
+            <a href="tel:+919552915265" class="contact-button call-button" style="padding: 8px 15px;">
+              <i class="fas fa-phone"></i> Call Now
+            </a>
+            <a href="https://wa.me/919552915265" target="_blank" class="contact-button whatsapp-button" style="padding: 8px 15px;">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </header>
+      
+
+    
+
+
+
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <!-- <a href="#clients">Our Clients</a> -->
+        <a href="#work">How We Work</a>
+        <!-- <a href="#industries">Industries</a> -->
+        <a href="#contact">Contact</a>
+    </nav>
+    <section class="hero">
+        <button class="arrow left" onclick="prevSlide()">&#10094;</button>
+        <div class="slider" id="slider">
+            <img src="service/distributedOK.jpg" alt="Automation Image 1">
+            <img src="service/hmi-ok.jpg" alt="Automation Image 2">
+            <img src="service/relaypanel.jpg" alt="Automation Image 3">
+            <img src="service/apfsok.jpg" alt="Automation Image 3">
+            <img src="service/pccok.jpg" alt="Automation Image 3">
+            <img src="service/plc.jpg" alt="Automation Image 3">
+            <img src="service/vfd-ok.jpg" alt="Automation Image 3">
+            <img src="service/m1.jpg" alt="Automation Image 3">
+            <img src="service/SCADA & Instrumentation Panels.webp" alt="Automation Image 3">
+        </div>
+        <button class="arrow right" onclick="nextSlide()">&#10095;</button>
+        <div class="hero-text">
+            <h1>Leading Industrial Automation Solutions</h1>
+            <p>Custom PLC & Relay Logic Panels, Retrofitting & End-to-End Automation</p>
+        </div>
+    </section>
+
+    <section id="about" style="padding: 70px 10%; background: linear-gradient(135deg, #f8f9fa, #eef5ff); text-align: center;">
+        <h2 style="
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #00509e, #00b4d8);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+            font-weight: 700;
+        ">
+            About Empire Automation
+        </h2>
+        <div style="width: 80px; height: 3px; background: orangered; margin: 10px auto 30px;"></div>
+    
+        <div style="max-width: 900px; margin: auto; color: #333; line-height: 1.8; font-size: 1.1rem; text-align: justify;">
+            <p><strong>Empire Automation</strong> is a trusted provider of custom-built 
+                <strong>PLC, VFD, and Relay Logic Panels</strong>, specializing in 
+                <strong>system integration</strong> and <strong>advanced retrofitting</strong> since <strong>2020</strong>.
+            </p>
+    
+            <p>We serve industries like <strong>manufacturing, power, pharmaceuticals, food processing, and water treatment</strong>, 
+                delivering automation solutions that boost efficiency, productivity, and energy savings.
+            </p>
+    
+            <p>Backed by <strong>technical expertise</strong>, <strong>quality workmanship</strong>, and <strong>timely execution</strong>, 
+                we help industries modernize with reliable, tailor-made systems.
+            </p>
+    
+            <p style="font-weight: 600; color: orangered; margin-top: 20px;">
+                Let’s build your future—automated, efficient, and sustainable.
+            </p>
+    
+            <h3 style="color: #00509e; margin: 30px 0 15px; font-size: 1.5rem; text-align: center;">
+                Our In-House Expertise Covers
+            </h3>
+            <ul style="
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+">
+    <li style="margin-bottom: 8px;">✔️ PLC Panels using trusted brands like Siemens, Allen Bradley, Mitsubishi, Delta, Omron, Schneider, Keyence, and BECKHOFF</li>
+    <li style="margin-bottom: 8px;">✔️ VFD panels designed for energy optimization and smooth motor control</li>
+    <li style="margin-bottom: 8px;">✔️ SCADA/HMI integration for smart process monitoring and control</li>
+    <li style="margin-bottom: 8px;">✔️ Retrofitting and panel upgrades for legacy machines and outdated systems</li>
+    <li style="margin-bottom: 8px;">✔️ Complete on-site services including wiring, testing, commissioning, and AMC support</li>
+</ul>
+
+        </div>
+    </section>
+    
+
+
+    <section id="vision-mission" style="padding: 40px 10%; background: #f8f9fa;">
+        <h2 style="text-align: center; color: #00509e; margin-bottom: 30px;">
+            Our Vision & Mission
+        </h2>
+        <div style="
+          display: flex;
+          flex-wrap: wrap;
+          gap: 20px;
+          justify-content: center;
+        ">
+            <!-- Vision Card -->
+            <div style="
+            flex: 1 1 300px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+          " onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
+                <div style="font-size: 2rem; margin-bottom: 10px; color: #ffd500;">🎯</div>
+                <h3 style="color: #00509e; margin-bottom: 10px;">Our Vision</h3>
+                <p style="color: #333; line-height: 1.6;">
+                    To become a leading force in industrial automation and retrofitting, 
+              empowering industries through innovative, reliable, and energy-efficient solutions 
+              that drive operational excellence and long-term growth.
+                </p>
+            </div>
+            <!-- Mission Card -->
+            <div style="
+            flex: 1 1 300px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+          " onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
+                <div style="font-size: 2rem; margin-bottom: 10px; color: #ffd500;">📌</div>
+                <h3 style="color: #00509e; margin-bottom: 10px;">Our Mission</h3>
+                <p style="color: #333; line-height: 1.6;">
+                    To design and deliver customized automation systems that align with 
+              industry-specific needs and evolving technologies.
+                    <br>
+                    <br>
+                    To provide seamless end-to-end services—from panel manufacturing to programming and on-site commissioning.
+                    <br>
+                    <br>
+                    To support our clients with energy-saving solutions, efficient retrofitting, and technical reliability.
+                    <br>
+                    <br>
+                    To build long-term relationships through quality workmanship, timely execution, and transparent service.
+                </p>
+            </div>
+        </div>
+    </section>
+    <section id="services">
+        <h2 style="
+text-align:center;
+font-size:2.2rem;
+font-weight:700;
+background: linear-gradient(90deg, #00509e, #00b4d8);
+color: transparent;
+-webkit-background-clip: text;
+background-clip: text;
+margin-bottom: 25px;
+">
+            Our Services
+        </h2>
+        <div class="services">
+            <div class="card">
+                <h3>PLC Panels</h3>
+                <img src="service/plcok.jpg" alt="PLC Panels">
+                <p>Advanced Programmable Logic Controller panels designed for seamless process automation, precision control, and improved productivity.</p>
+            </div>
+            <div class="card">
+                <h3>HMI Panels</h3>
+                <img src="service/hmi-ok.jpg" alt="HMI Panels">
+                <p>User-friendly Human-Machine Interface panels offering intuitive control and real-time system monitoring for operators.</p>
+            </div>
+            <div class="card">
+                <h3>Relay Logic Panels</h3>
+                <img src="service/relaypanel.jpg" alt="Relay Logic Panels">
+                <p>Reliable and cost-effective relay-based control panels for conventional process control and equipment management.</p>
+            </div>
+            <div class="card">
+                <h3>VFD Panels</h3>
+                <img src="service/vfd-ok.jpg" alt="VFD Panels">
+                <p>Energy-efficient Variable Frequency Drive panels engineered to control motor speeds, reduce power consumption, and enhance performance.</p>
+            </div>
+            <div class="card">
+                <h3>MCC Panels</h3>
+                <img src="service/mcc-okk.jpg" alt="MCC Panels">
+                <p>Motor Control Center panels for centralized motor operation, ensuring safety, reliability, and smooth industrial operations.</p>
+            </div>
+            <div class="card">
+                <h3>PCC Panels</h3>
+                <img src="service/pccok.jpg" alt="PCC Panels">
+                <p>Power Control Center panels for efficient power distribution, system protection, and monitoring in industrial plants.</p>
+            </div>
+            <div class="card">
+                <h3>APFC Panels</h3>
+                <img src="service/apfsok.jpg" alt="APFC Panels">
+                <p>Automatic Power Factor Correction panels to improve power quality, reduce electricity costs, and ensure efficient energy usage.</p>
+            </div>
+            <div class="card">
+                <h3>Distribution Panels</h3>
+                <img src="service/distributedOK.jpg" alt="Distribution Panels">
+                <p>Safe and robust distribution boards for efficient electrical power management across multiple circuits and equipment.</p>
+            </div>
+            <div class="card">
+                <h3>SCADA & Instrumentation Panels</h3>
+                <img src="service/SCADA & Instrumentation Panels.webp" alt="SCADA Panels">
+                <p>Integrated SCADA and instrumentation panels for real-time monitoring, data acquisition, and complete process control.</p>
+            </div>
+            <div class="card">
+                <h3>Retrofitting & Upgradation Panels</h3>
+                <img src="service/Retrofitting & Upgradation Panels.jpeg" alt="Retrofitting Panels">
+                <p>Modernization of existing systems with retrofitting and upgradation panels to enhance efficiency, safety, and compliance.</p>
+            </div>
+        </div>
+    </section>
+    <section id="work">
+        <h2 style="
+text-align:center;
+font-size:2.2rem;
+font-weight:700;
+background: linear-gradient(90deg, #00509e, #00b4d8);
+color: transparent;
+-webkit-background-clip: text;
+background-clip: text;
+margin-bottom: 25px;
+">
+            How We Work
+        </h2>
+        <div class="vertical-timeline">
+            <div class="timeline-item">
+                <div class="timeline-icon">1</div>
+                <div class="timeline-content">
+                    <h3>Enquiry</h3>
+                    <ul>
+                        <li>Understand your requirements</li>
+                        <li>Identify project needs</li>
+                        <li>Initial consultation</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon">2</div>
+                <div class="timeline-content">
+                    <h3>Quotation</h3>
+                    <ul>
+                        <li>Prepare detailed proposal</li>
+                        <li>Transparent pricing</li>
+                        <li>Discuss project scope</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon">3</div>
+                <div class="timeline-content">
+                    <h3>Design</h3>
+                    <ul>
+                        <li>Create tailored solutions</li>
+                        <li>Engineering approval</li>
+                        <li>Optimize performance</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon">4</div>
+                <div class="timeline-content">
+                    <h3>Fabrication</h3>
+                    <ul>
+                        <li>High-quality materials</li>
+                        <li>Precision assembly</li>
+                        <li>Quality checks</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-icon">5</div>
+                <div class="timeline-content">
+                    <h3>Testing & Delivery</h3>
+                    <ul>
+                        <li>Rigorous testing</li>
+                        <li>On-time delivery</li>
+                        <li>Installation support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="industries">
+        <h2>Industries We Serve</h2>
+        <div class="industries">
+            <div class="industry-card">Manufacturing</div>
+            <div class="industry-card">Power & Energy</div>
+            <div class="industry-card">Food & Beverage</div>
+            <div class="industry-card">Water Treatment</div>
+            <div class="industry-card">Textile & Packaging</div>
+            <div class="industry-card">Pharmaceutical</div>
+            <div class="industry-card">Oil & Gas</div>
+            <div class="industry-card">Automotive</div>
+            <div class="industry-card">Process Control</div>
+            <div class="industry-card">Mining & Metals</div>
+        </div>
+    </section>
+    <section id="clients">
+        <h2>Our Clients</h2>
+        <p class="clients-intro">Trusted by leading companies across industries for reliable automation and electrical solutions.</p>
+        <div class="clients-grid">
+            <div class="client-card">
+                <img src="ourclient/adani.png" alt="Adani">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/mahindra.jpg" alt="Mahindra">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/1631338772259.jpeg" alt="Netel India">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/lnt.jpeg" alt="L&T">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/hindustan.webp" alt="Client 5">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/kothari.png" alt="Client 5">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/artificial.jpg" alt="Client 5">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/TATA.ev-logo-Negative-1-scaled.jpg" alt="Client 5">
+            </div>
+            <div class="client-card">
+                <img src="ourclient/tritech.png" alt="Client 5">
+            </div>
+            <div class="client-card more-card" style="
+background: linear-gradient(135deg, #00509e, #00b4d8);
+color: white;
+font-weight: 600;
+font-size: 1rem;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+">
+                <span>And Many More…</span>
+            </div>
+        </div>
+    </section>
+    <section id="contact" style="padding: 40px 5%;">
+        <h2 style="text-align: center; color: #00509e; margin-bottom: 20px;">Contact Us</h2>
+        <!-- Contact Person Cards -->
+        <div style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        ">
+            <div style="
+              background: white;
+              border-radius: 10px;
+              box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+              padding: 20px;
+              text-align: center;
+              transition: transform 0.3s;
+          " onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                <h3 style="color: #00509e; margin-bottom: 5px;">Info</h3>
+                <p>
+                    <strong>Name:</strong> Mr. Sachin Bhosale
+                </p>
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:+919552915265" style="color: #00509e; text-decoration: none;">+91 9552915265</a>
+                </p>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:info@empireautomation.in" style="color: #00509e; text-decoration: none;">Info@empireautomation.in</a>
+                </p>
+            </div>
+            <div style="
+              background: white;
+              border-radius: 10px;
+              box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+              padding: 20px;
+              text-align: center;
+              transition: transform 0.3s;
+          " onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                <h3 style="color: #00509e; margin-bottom: 5px;">Purchase</h3>
+                <p>
+                    <strong>Name:</strong> Mr. Avinash Sawant
+                </p>
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:+91-9169583939" style="color: #00509e; text-decoration: none;">+91 9665649056</a>
+                </p>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:Purchase@empireautomation.in" style="color: #00509e; text-decoration: none;">purchase@empireautomation.in</a>
+                </p>
+            </div>
+            <div style="
+              background: white;
+              border-radius: 10px;
+              box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+              padding: 20px;
+              text-align: center;
+              transition: transform 0.3s;
+          " onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                <h3 style="color: #00509e; margin-bottom: 5px;">Sales</h3>
+                <p>
+                    <strong>Name:</strong> Mr. Sachin Bhosale
+                </p>
+                <p>
+                    <strong>Phone:</strong>
+                    <a href="tel:+919552915265" style="color: #00509e; text-decoration: none;">+91 9552915265</a>
+                </p>
+                <p>
+                    <strong>Email:</strong>
+                    <a href="mailto:sales@empireautomation.in" style="color: #00509e; text-decoration: none;">sales@empireautomation.in</a>
+                </p>
+            </div>
+           
+        </div>
+        <!-- Map -->
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch; margin-top: 20px;">
+            <!-- Address Section -->
+            <div style="
+                flex: 1 1 300px;
+                background: #f8f9fa;
+                border-radius: 10px;
+                padding: 20px;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                color: #333;
+            ">
+                <h3 style="color: #00509e; margin-bottom: 10px;">Our Offices</h3>
+                <p>
+                    <strong>Registered Address:</strong>
+                    <br>Bijali Nagar, Chinchwad, Pune 411033
+                </p>
+                <p>
+                    <strong>Working Address:</strong>
+                   <br>MANGALMURTI INDUSTRIAL COMPLEX,
+                   HOCKEY STADIUM ROAD, T BLOCK,
+                   MIDC BHOSARI, PIMPRI - 411 026 <br>
+                </p>
+            </div>
+            <!-- Map Section -->
+            <div style="flex: 2 1 400px; min-height: 300px;">
+                <iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.0647478825414!2d73.85625581518436!3d18.62978198735115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c0a9dbefc4e1%3A0x2fda8cfc9f4d3ff!2sMangalmurti%20Industrial%20Complex%2C%20Magar%20Stadium%20Rd%2C%20T%20Block%2C%20MIDC%2C%20Bhosari%2C%20Pimpri-Chinchwad%2C%20Maharashtra%20411026!5e0!3m2!1sen!2sin!4v1699790164150!5m2!1sen!2sin"
+  width="100%"
+  height="100%"
+  style="border:0; border-radius:10px;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe>
+
+            </div>
+        </div>
+    </section>
+    <footer style="background: #002855; color: white; padding: 20px 5%;">
+        <div class="footer-container" style="
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+            max-width: 1200px;
+            margin: auto;
+        ">
+            <!-- About -->
+            <div class="footer-about" style="flex: 1 1 250px;">
+                <h3 style="color: #ffd500;">Empire Automation</h3>
+                <p>Your trusted partner for industrial automation and control solutions, delivering efficiency and innovation worldwide.</p>
+            </div>
+    
+            <!-- Quick Access -->
+            <div class="footer-links" style="flex: 1 1 200px;">
+                <h4 style="color: #ffd500;">Quick Access</h4>
+                <ul style="list-style: none; padding: 0; line-height: 1.8;">
+                    <li><a href="#about" style="color: white; text-decoration: none;">About Us</a></li>
+                    <li><a href="#services" style="color: white; text-decoration: none;">Services</a></li>
+                    <li><a href="#clients" style="color: white; text-decoration: none;">Our Clients</a></li>
+                    <li><a href="#contact" style="color: white; text-decoration: none;">Contact Us</a></li>
+                </ul>
+            </div>
+    
+            <!-- Social Media -->
+            <div class="footer-social" style="flex: 1 1 200px;">
+                <h4 style="color: #ffd500;">Follow Us</h4>
+                <div class="social-icons" style="display: flex; gap: 15px; margin-top: 10px;">
+                    <a href="https://youtube.com/@empireautomation0230?si=oOH-YjYcBsdv_LVY" target="_blank" aria-label="You Tube" style="color: white; font-size: 1.2rem;">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/company/empireautomtion0230/" target="_blank" aria-label="LinkedIn" style="color: white; font-size: 1.2rem;">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.instagram.com/empireautomation/?igsh=MXg3a3A0OGRscWdzMg%3D%3D&utm_source=qr#" target="_blank" aria-label="Instagram" style="color: white; font-size: 1.2rem;">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/919552915265" target="_blank" aria-label="WhatsApp" style="color: white; font-size: 1.2rem;">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    
+        <p class="footer-bottom" style="text-align: center; margin-top: 20px; font-size: 0.9rem; color: #ccc;">
+            &copy; 2025 Empire Automation. All rights reserved. <br>
+            Developer – Onkar Kadam | 9169583939
+        </p>
+    </footer>
+    
+    <script>
+    let currentIndex = 0;
+    const slider = document.getElementById('slider');
+    const slides = slider.children;
+
+    function showSlide(index) {
+        currentIndex = (index + slides.length) % slides.length;
+        slider.style.transform = `translateX(${-currentIndex * 100}%)`;
+    }
+
+    function nextSlide() { showSlide(currentIndex + 1); }
+    function prevSlide() { showSlide(currentIndex - 1); }
+
+    setInterval(nextSlide, 4000); // Auto-scroll every 4 seconds
+    </script>
+
+
+</body>
+</html>
